@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260820T065040Z",
-      "generated_at": "2026-08-20T06:50:40Z",
-      "as_of": "2026-08-20T06:50:40Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 2,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0147",
-      "top_account_name": "Cobaltpeak Media",
-      "calibration_precision": 0.55
-    },
-    {
       "run_id": "rsc-20260821T065149Z",
       "generated_at": "2026-08-21T06:51:49Z",
       "as_of": "2026-08-21T06:51:49Z",
@@ -1401,6 +1387,20 @@
       "top_account_id": "acct_0151",
       "top_account_name": "Ridgeriver Works",
       "calibration_precision": 0.5
+    },
+    {
+      "run_id": "rsc-20261128T151432Z",
+      "generated_at": "2026-11-28T15:14:32Z",
+      "as_of": "2026-11-28T15:14:32Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 2,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0029",
+      "top_account_name": "Deltapeak Networks",
+      "calibration_precision": 0.55
     }
   ]
 }
