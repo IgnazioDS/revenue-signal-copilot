@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260824T070330Z",
-      "generated_at": "2026-08-24T07:03:30Z",
-      "as_of": "2026-08-24T07:03:30Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 2,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0170",
-      "top_account_name": "Atlaspeak Foods",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260825T065233Z",
       "generated_at": "2026-08-25T06:52:33Z",
       "as_of": "2026-08-25T06:52:33Z",
@@ -1401,6 +1387,20 @@
       "top_account_id": "acct_0156",
       "top_account_name": "Maplefield Health",
       "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261203T063609Z",
+      "generated_at": "2026-12-03T06:36:09Z",
+      "as_of": "2026-12-03T06:36:09Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 1,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0011",
+      "top_account_name": "Deltafork Capital",
+      "calibration_precision": 0.5
     }
   ]
 }
