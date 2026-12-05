@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260826T065345Z",
-      "generated_at": "2026-08-26T06:53:45Z",
-      "as_of": "2026-08-26T06:53:45Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 2,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0136",
-      "top_account_name": "Crestline Works",
-      "calibration_precision": 0.55
-    },
-    {
       "run_id": "rsc-20260827T172720Z",
       "generated_at": "2026-08-27T17:27:20Z",
       "as_of": "2026-08-27T17:27:20Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0002",
       "top_account_name": "Deltagrove Analytics",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261205T152111Z",
+      "generated_at": "2026-12-05T15:21:11Z",
+      "as_of": "2026-12-05T15:21:11Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 1,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0185",
+      "top_account_name": "Onyxwave Works",
       "calibration_precision": 0.55
     }
   ]
