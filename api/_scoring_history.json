@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260830T113140Z",
-      "generated_at": "2026-08-30T11:31:40Z",
-      "as_of": "2026-08-30T11:31:40Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 1,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0085",
-      "top_account_name": "Quantloop Works",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260831T130453Z",
       "generated_at": "2026-08-31T13:04:53Z",
       "as_of": "2026-08-31T13:04:53Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0172",
       "top_account_name": "Vertexshore Software",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261209T201346Z",
+      "generated_at": "2026-12-09T20:13:46Z",
+      "as_of": "2026-12-09T20:13:46Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 2,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0196",
+      "top_account_name": "Summitline Health",
       "calibration_precision": 0.55
     }
   ]
