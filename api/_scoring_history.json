@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260831T130453Z",
-      "generated_at": "2026-08-31T13:04:53Z",
-      "as_of": "2026-08-31T13:04:53Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 1,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0048",
-      "top_account_name": "Bluegate Group",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260901T112002Z",
       "generated_at": "2026-09-01T11:20:02Z",
       "as_of": "2026-09-01T11:20:02Z",
@@ -1401,6 +1387,20 @@
       "top_account_id": "acct_0196",
       "top_account_name": "Summitline Health",
       "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261210T220952Z",
+      "generated_at": "2026-12-10T22:09:52Z",
+      "as_of": "2026-12-10T22:09:52Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 3,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0077",
+      "top_account_name": "Northfork Group",
+      "calibration_precision": 0.5
     }
   ]
 }

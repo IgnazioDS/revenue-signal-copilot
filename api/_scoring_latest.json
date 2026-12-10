@@ -3,22 +3,22 @@
   "benchmark_type": "scoring",
   "mode": "live",
   "status": "operational",
-  "run_id": "rsc-20261209T201346Z",
+  "run_id": "rsc-20261210T220952Z",
   "fixture": "synthetic-crm-v1",
   "dataset_kind": "synthetic-public",
   "schema_version": 1,
-  "generated_at": "2026-12-09T20:13:46Z",
-  "as_of": "2026-12-09T20:13:46Z",
+  "generated_at": "2026-12-10T22:09:52Z",
+  "as_of": "2026-12-10T22:09:52Z",
   "metrics": {
     "accounts_total": 200,
     "accounts_scored_24h": 200,
-    "signals_detected_24h": 2,
+    "signals_detected_24h": 3,
     "high_priority_accounts": 0
   },
   "calibration": {
     "metric": "precision_at_20",
     "k": 20,
-    "precision": 0.55,
+    "precision": 0.5,
     "baseline_win_rate": 0.44,
     "labeled_accounts": 50,
     "note": "Share of the top-ranked labeled accounts that converted (won). Baseline is the overall win rate across all labels. Outcomes are never a scoring input."
@@ -26,165 +26,282 @@
   "ranked_accounts": [
     {
       "rank": 1,
-      "account_id": "acct_0196",
-      "name": "Summitline Health",
-      "industry": "EdTech",
-      "score": 26,
+      "account_id": "acct_0077",
+      "name": "Northfork Group",
+      "industry": "Healthcare",
+      "score": 32,
       "priority": "low",
-      "evidence_points": 25.97,
-      "why": "Summitline Health scored 26/100 on 26 evidence points: hiring activity 1 day ago, internal rep note about 7 months ago, internal rep note about 8 months ago, plus 2 more.",
+      "evidence_points": 31.56,
+      "why": "Northfork Group scored 32/100 on 32 evidence points: infrastructure shift today, internal rep note about 8 months ago, infrastructure shift about 10 months ago, plus 2 more.",
       "top_kinds": [
-        "hiring",
+        "infra_shift",
         "internal_note"
       ],
       "trace": [
         {
-          "signal_id": "inj_20261209_0",
-          "kind": "hiring",
+          "signal_id": "inj_20261210_0",
+          "kind": "infra_shift",
           "source": "daily-injection",
-          "captured_at": "2026-12-09T07:13:46Z",
-          "age_days": 0.5,
-          "base_points": 22.0,
-          "recency_factor": 0.9876,
-          "points": 21.73,
-          "reason": "hiring activity 1 day ago"
+          "captured_at": "2026-12-10T18:09:52Z",
+          "age_days": 0.2,
+          "base_points": 30.0,
+          "recency_factor": 0.9971,
+          "points": 29.91,
+          "reason": "infrastructure shift today"
         },
         {
-          "signal_id": "sig_00890",
+          "signal_id": "sig_00339",
           "kind": "internal_note",
           "source": "rep-note",
-          "captured_at": "2026-05-18T22:14:00Z",
-          "age_days": 204.9,
+          "captured_at": "2026-04-05T06:23:00Z",
+          "age_days": 249.7,
           "base_points": 26.0,
-          "recency_factor": 0.0937,
-          "points": 2.44,
-          "reason": "internal rep note about 7 months ago"
-        },
-        {
-          "signal_id": "sig_00893",
-          "kind": "internal_note",
-          "source": "call-log",
-          "captured_at": "2026-04-03T21:33:00Z",
-          "age_days": 249.9,
-          "base_points": 26.0,
-          "recency_factor": 0.0557,
+          "recency_factor": 0.0559,
           "points": 1.45,
           "reason": "internal rep note about 8 months ago"
         },
         {
-          "signal_id": "sig_00891",
-          "kind": "job_change",
-          "source": "linkedin",
-          "captured_at": "2026-01-30T02:47:00Z",
-          "age_days": 313.7,
-          "base_points": 40.0,
-          "recency_factor": 0.008,
-          "points": 0.32,
-          "reason": "job-change event about 10 months ago"
+          "signal_id": "sig_00340",
+          "kind": "infra_shift",
+          "source": "wappalyzer",
+          "captured_at": "2026-02-10T16:45:00Z",
+          "age_days": 303.2,
+          "base_points": 30.0,
+          "recency_factor": 0.0052,
+          "points": 0.16,
+          "reason": "infrastructure shift about 10 months ago"
         },
         {
-          "signal_id": "sig_00892",
-          "kind": "internal_note",
-          "source": "rep-note",
-          "captured_at": "2025-05-15T11:08:00Z",
-          "age_days": 573.4,
-          "base_points": 26.0,
-          "recency_factor": 0.0013,
-          "points": 0.03,
-          "reason": "internal rep note about 1.6 years ago"
+          "signal_id": "sig_00341",
+          "kind": "job_change",
+          "source": "crunchbase",
+          "captured_at": "2025-09-08T23:07:00Z",
+          "age_days": 458.0,
+          "base_points": 44.0,
+          "recency_factor": 0.0009,
+          "points": 0.04,
+          "reason": "job-change event at Director about 1.3 years ago"
+        },
+        {
+          "signal_id": "sig_00338",
+          "kind": "job_change",
+          "source": "clearbit",
+          "captured_at": "2025-02-22T07:43:00Z",
+          "age_days": 656.6,
+          "base_points": 40.0,
+          "recency_factor": 0.0,
+          "points": 0.0,
+          "reason": "job-change event about 1.8 years ago"
         }
       ]
     },
     {
       "rank": 2,
-      "account_id": "acct_0180",
-      "name": "Ridgespark Media",
+      "account_id": "acct_0123",
+      "name": "Cedarvale Industries",
       "industry": "Retail",
-      "score": 22,
+      "score": 27,
       "priority": "low",
-      "evidence_points": 22.5,
-      "why": "Ridgespark Media scored 22/100 on 22 evidence points: hiring activity today, job-change event about 9 months ago, hiring activity about 8 months ago, plus 3 more.",
+      "evidence_points": 27.11,
+      "why": "Cedarvale Industries scored 27/100 on 27 evidence points: internal rep note today, job-change event about 8 months ago, hiring activity about 7 months ago, plus 2 more.",
       "top_kinds": [
-        "hiring",
-        "job_change"
+        "internal_note",
+        "job_change",
+        "hiring"
       ],
       "trace": [
         {
-          "signal_id": "inj_20261209_1",
-          "kind": "hiring",
+          "signal_id": "inj_20261210_1",
+          "kind": "internal_note",
           "source": "daily-injection",
-          "captured_at": "2026-12-09T10:13:46Z",
+          "captured_at": "2026-12-10T13:09:52Z",
           "age_days": 0.4,
-          "base_points": 22.0,
-          "recency_factor": 0.9904,
-          "points": 21.79,
-          "reason": "hiring activity today"
+          "base_points": 26.0,
+          "recency_factor": 0.9957,
+          "points": 25.89,
+          "reason": "internal rep note today"
         },
         {
-          "signal_id": "sig_00792",
+          "signal_id": "sig_00523",
           "kind": "job_change",
-          "source": "linkedin",
-          "captured_at": "2026-03-03T14:04:00Z",
-          "age_days": 281.3,
+          "source": "crunchbase",
+          "captured_at": "2026-04-13T15:51:00Z",
+          "age_days": 241.3,
           "base_points": 40.0,
-          "recency_factor": 0.0131,
-          "points": 0.53,
-          "reason": "job-change event about 9 months ago"
+          "recency_factor": 0.0243,
+          "points": 0.97,
+          "reason": "job-change event about 8 months ago"
         },
         {
-          "signal_id": "sig_00790",
+          "signal_id": "sig_00522",
+          "kind": "hiring",
+          "source": "greenhouse",
+          "captured_at": "2026-05-17T02:54:00Z",
+          "age_days": 207.8,
+          "base_points": 22.0,
+          "recency_factor": 0.0082,
+          "points": 0.18,
+          "reason": "hiring activity about 7 months ago"
+        },
+        {
+          "signal_id": "sig_00524",
+          "kind": "hiring",
+          "source": "careers-page",
+          "captured_at": "2026-03-19T03:55:00Z",
+          "age_days": 266.8,
+          "base_points": 22.0,
+          "recency_factor": 0.0021,
+          "points": 0.05,
+          "reason": "hiring activity about 9 months ago"
+        },
+        {
+          "signal_id": "sig_00521",
           "kind": "hiring",
           "source": "lever",
-          "captured_at": "2026-04-18T15:15:00Z",
-          "age_days": 235.2,
+          "captured_at": "2026-02-17T15:34:00Z",
+          "age_days": 296.3,
           "base_points": 22.0,
-          "recency_factor": 0.0044,
-          "points": 0.1,
-          "reason": "hiring activity about 8 months ago"
-        },
-        {
-          "signal_id": "sig_00794",
-          "kind": "infra_shift",
-          "source": "builtwith",
-          "captured_at": "2025-12-12T10:20:00Z",
-          "age_days": 362.4,
-          "base_points": 30.0,
-          "recency_factor": 0.0019,
-          "points": 0.06,
-          "reason": "infrastructure shift about 12 months ago"
-        },
-        {
-          "signal_id": "sig_00793",
-          "kind": "hiring",
-          "source": "lever",
-          "captured_at": "2026-02-13T12:24:00Z",
-          "age_days": 299.3,
-          "base_points": 22.0,
-          "recency_factor": 0.001,
+          "recency_factor": 0.0011,
           "points": 0.02,
           "reason": "hiring activity about 10 months ago"
-        },
-        {
-          "signal_id": "sig_00791",
-          "kind": "infra_shift",
-          "source": "builtwith",
-          "captured_at": "2025-07-11T00:53:00Z",
-          "age_days": 516.8,
-          "base_points": 30.0,
-          "recency_factor": 0.0001,
-          "points": 0.0,
-          "reason": "infrastructure shift about 1.4 years ago"
         }
       ]
     },
     {
       "rank": 3,
+      "account_id": "acct_0120",
+      "name": "Quantfield Media",
+      "industry": "Logistics",
+      "score": 25,
+      "priority": "low",
+      "evidence_points": 25.24,
+      "why": "Quantfield Media scored 25/100 on 25 evidence points: hiring activity today, job-change event about 7 months ago, internal rep note about 10 months ago, plus 7 more.",
+      "top_kinds": [
+        "hiring",
+        "job_change",
+        "internal_note"
+      ],
+      "trace": [
+        {
+          "signal_id": "inj_20261210_2",
+          "kind": "hiring",
+          "source": "daily-injection",
+          "captured_at": "2026-12-10T19:09:52Z",
+          "age_days": 0.1,
+          "base_points": 22.0,
+          "recency_factor": 0.9971,
+          "points": 21.94,
+          "reason": "hiring activity today"
+        },
+        {
+          "signal_id": "sig_00507",
+          "kind": "job_change",
+          "source": "linkedin",
+          "captured_at": "2026-05-05T12:59:00Z",
+          "age_days": 219.4,
+          "base_points": 40.0,
+          "recency_factor": 0.0341,
+          "points": 1.36,
+          "reason": "job-change event about 7 months ago"
+        },
+        {
+          "signal_id": "sig_00506",
+          "kind": "internal_note",
+          "source": "rep-note",
+          "captured_at": "2026-02-17T08:29:00Z",
+          "age_days": 296.6,
+          "base_points": 26.0,
+          "recency_factor": 0.0325,
+          "points": 0.85,
+          "reason": "internal rep note about 10 months ago"
+        },
+        {
+          "signal_id": "sig_00502",
+          "kind": "infra_shift",
+          "source": "builtwith",
+          "captured_at": "2026-04-22T18:06:00Z",
+          "age_days": 232.2,
+          "base_points": 30.0,
+          "recency_factor": 0.0179,
+          "points": 0.54,
+          "reason": "infrastructure shift about 8 months ago"
+        },
+        {
+          "signal_id": "sig_00500",
+          "kind": "job_change",
+          "source": "crunchbase",
+          "captured_at": "2026-01-05T14:05:00Z",
+          "age_days": 339.3,
+          "base_points": 52.0,
+          "recency_factor": 0.0054,
+          "points": 0.28,
+          "reason": "job-change event at VP+ about 11 months ago"
+        },
+        {
+          "signal_id": "sig_00508",
+          "kind": "job_change",
+          "source": "clearbit",
+          "captured_at": "2025-12-14T12:34:00Z",
+          "age_days": 361.4,
+          "base_points": 52.0,
+          "recency_factor": 0.0038,
+          "points": 0.2,
+          "reason": "job-change event at VP+ about 12 months ago"
+        },
+        {
+          "signal_id": "sig_00505",
+          "kind": "job_change",
+          "source": "crunchbase",
+          "captured_at": "2025-09-04T23:42:00Z",
+          "age_days": 461.9,
+          "base_points": 52.0,
+          "recency_factor": 0.0008,
+          "points": 0.04,
+          "reason": "job-change event at VP+ about 1.3 years ago"
+        },
+        {
+          "signal_id": "sig_00501",
+          "kind": "infra_shift",
+          "source": "dns-records",
+          "captured_at": "2025-11-02T07:15:00Z",
+          "age_days": 403.6,
+          "base_points": 30.0,
+          "recency_factor": 0.0009,
+          "points": 0.03,
+          "reason": "infrastructure shift about 1.1 years ago"
+        },
+        {
+          "signal_id": "sig_00503",
+          "kind": "hiring",
+          "source": "careers-page",
+          "captured_at": "2025-03-28T08:07:00Z",
+          "age_days": 622.6,
+          "base_points": 22.0,
+          "recency_factor": 0.0,
+          "points": 0.0,
+          "reason": "hiring activity about 1.7 years ago"
+        },
+        {
+          "signal_id": "sig_00504",
+          "kind": "hiring",
+          "source": "careers-page",
+          "captured_at": "2025-08-02T09:19:00Z",
+          "age_days": 495.5,
+          "base_points": 22.0,
+          "recency_factor": 0.0,
+          "points": 0.0,
+          "reason": "hiring activity about 1.4 years ago"
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "account_id": "acct_0085",
       "name": "Quantloop Works",
       "industry": "EdTech",
       "score": 7,
       "priority": "low",
-      "evidence_points": 7.46,
+      "evidence_points": 7.35,
       "why": "Quantloop Works scored 7/100 on 7 evidence points: job-change event at Director about 7 months ago, internal rep note about 8 months ago, job-change event about 8 months ago, plus 5 more.",
       "top_kinds": [
         "job_change",
@@ -196,10 +313,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-05-24T11:44:00Z",
-          "age_days": 199.4,
+          "age_days": 200.4,
           "base_points": 44.0,
-          "recency_factor": 0.0464,
-          "points": 2.04,
+          "recency_factor": 0.0456,
+          "points": 2.01,
           "reason": "job-change event at Director about 7 months ago"
         },
         {
@@ -207,10 +324,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-04-26T13:00:00Z",
-          "age_days": 227.3,
+          "age_days": 228.4,
           "base_points": 26.0,
-          "recency_factor": 0.0724,
-          "points": 1.88,
+          "recency_factor": 0.0715,
+          "points": 1.86,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -218,10 +335,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-04-24T07:11:00Z",
-          "age_days": 229.5,
+          "age_days": 230.6,
           "base_points": 40.0,
-          "recency_factor": 0.0291,
-          "points": 1.17,
+          "recency_factor": 0.0287,
+          "points": 1.15,
           "reason": "job-change event about 8 months ago"
         },
         {
@@ -229,10 +346,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-03-25T16:40:00Z",
-          "age_days": 259.1,
+          "age_days": 260.2,
           "base_points": 44.0,
-          "recency_factor": 0.0185,
-          "points": 0.81,
+          "recency_factor": 0.0182,
+          "points": 0.8,
           "reason": "job-change event at Director about 9 months ago"
         },
         {
@@ -240,10 +357,10 @@
           "kind": "infra_shift",
           "source": "builtwith",
           "captured_at": "2026-05-05T03:03:00Z",
-          "age_days": 218.7,
+          "age_days": 219.8,
           "base_points": 30.0,
-          "recency_factor": 0.0226,
-          "points": 0.68,
+          "recency_factor": 0.0222,
+          "points": 0.67,
           "reason": "infrastructure shift about 7 months ago"
         },
         {
@@ -251,10 +368,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-02-17T14:37:00Z",
-          "age_days": 295.2,
+          "age_days": 296.3,
           "base_points": 52.0,
-          "recency_factor": 0.0106,
-          "points": 0.55,
+          "recency_factor": 0.0104,
+          "points": 0.54,
           "reason": "job-change event at VP+ about 10 months ago"
         },
         {
@@ -262,10 +379,10 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-05-12T08:22:00Z",
-          "age_days": 211.5,
+          "age_days": 212.6,
           "base_points": 22.0,
-          "recency_factor": 0.0075,
-          "points": 0.17,
+          "recency_factor": 0.0074,
+          "points": 0.16,
           "reason": "hiring activity about 7 months ago"
         },
         {
@@ -273,7 +390,7 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2025-11-30T14:27:00Z",
-          "age_days": 374.2,
+          "age_days": 375.3,
           "base_points": 52.0,
           "recency_factor": 0.0031,
           "points": 0.16,
@@ -282,13 +399,13 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "account_id": "acct_0010",
       "name": "Silvervale Dynamics",
       "industry": "Retail",
       "score": 7,
       "priority": "low",
-      "evidence_points": 7.29,
+      "evidence_points": 7.19,
       "why": "Silvervale Dynamics scored 7/100 on 7 evidence points: internal rep note about 7 months ago, internal rep note about 7 months ago, job-change event about 8 months ago, plus 4 more.",
       "top_kinds": [
         "internal_note",
@@ -300,10 +417,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-05-03T21:41:00Z",
-          "age_days": 219.9,
+          "age_days": 221.0,
           "base_points": 26.0,
-          "recency_factor": 0.0788,
-          "points": 2.05,
+          "recency_factor": 0.0778,
+          "points": 2.02,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -311,10 +428,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-04-30T12:14:00Z",
-          "age_days": 223.3,
+          "age_days": 224.4,
           "base_points": 26.0,
-          "recency_factor": 0.0758,
-          "points": 1.97,
+          "recency_factor": 0.0748,
+          "points": 1.95,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -322,10 +439,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-04-18T15:20:00Z",
-          "age_days": 235.2,
+          "age_days": 236.3,
           "base_points": 40.0,
-          "recency_factor": 0.0267,
-          "points": 1.07,
+          "recency_factor": 0.0263,
+          "points": 1.05,
           "reason": "job-change event about 8 months ago"
         },
         {
@@ -333,10 +450,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-02-17T15:04:00Z",
-          "age_days": 295.2,
+          "age_days": 296.3,
           "base_points": 26.0,
-          "recency_factor": 0.033,
-          "points": 0.86,
+          "recency_factor": 0.0326,
+          "points": 0.85,
           "reason": "internal rep note about 10 months ago"
         },
         {
@@ -344,20 +461,20 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-03-30T02:42:00Z",
-          "age_days": 254.7,
+          "age_days": 255.8,
           "base_points": 40.0,
-          "recency_factor": 0.0198,
-          "points": 0.79,
-          "reason": "job-change event about 8 months ago"
+          "recency_factor": 0.0194,
+          "points": 0.78,
+          "reason": "job-change event about 9 months ago"
         },
         {
           "signal_id": "sig_00048",
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-02-14T15:20:00Z",
-          "age_days": 298.2,
+          "age_days": 299.3,
           "base_points": 40.0,
-          "recency_factor": 0.0101,
+          "recency_factor": 0.01,
           "points": 0.4,
           "reason": "job-change event about 10 months ago"
         },
@@ -366,22 +483,22 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-05-07T05:36:00Z",
-          "age_days": 216.6,
+          "age_days": 217.7,
           "base_points": 22.0,
-          "recency_factor": 0.0067,
-          "points": 0.15,
+          "recency_factor": 0.0065,
+          "points": 0.14,
           "reason": "hiring activity about 7 months ago"
         }
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "account_id": "acct_0148",
       "name": "Northloop Media",
       "industry": "Manufacturing",
       "score": 7,
       "priority": "low",
-      "evidence_points": 7.15,
+      "evidence_points": 7.04,
       "why": "Northloop Media scored 7/100 on 7 evidence points: internal rep note about 7 months ago, job-change event at VP+ about 8 months ago, internal rep note about 8 months ago, plus 6 more.",
       "top_kinds": [
         "internal_note",
@@ -393,10 +510,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-05-01T10:10:00Z",
-          "age_days": 222.4,
+          "age_days": 223.5,
           "base_points": 26.0,
-          "recency_factor": 0.0766,
-          "points": 1.99,
+          "recency_factor": 0.0756,
+          "points": 1.97,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -404,10 +521,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-04-28T23:09:00Z",
-          "age_days": 224.9,
+          "age_days": 226.0,
           "base_points": 52.0,
-          "recency_factor": 0.0313,
-          "points": 1.63,
+          "recency_factor": 0.0308,
+          "points": 1.6,
           "reason": "job-change event at VP+ about 8 months ago"
         },
         {
@@ -415,10 +532,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-04-01T10:13:00Z",
-          "age_days": 252.4,
+          "age_days": 253.5,
           "base_points": 26.0,
-          "recency_factor": 0.0541,
-          "points": 1.41,
+          "recency_factor": 0.0535,
+          "points": 1.39,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -426,10 +543,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-05-01T15:58:00Z",
-          "age_days": 222.2,
+          "age_days": 223.3,
           "base_points": 40.0,
-          "recency_factor": 0.0326,
-          "points": 1.31,
+          "recency_factor": 0.0321,
+          "points": 1.28,
           "reason": "job-change event about 7 months ago"
         },
         {
@@ -437,10 +554,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-03-11T16:58:00Z",
-          "age_days": 273.1,
+          "age_days": 274.2,
           "base_points": 40.0,
-          "recency_factor": 0.0149,
-          "points": 0.6,
+          "recency_factor": 0.0146,
+          "points": 0.59,
           "reason": "job-change event about 9 months ago"
         },
         {
@@ -448,9 +565,9 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2025-12-29T03:23:00Z",
-          "age_days": 345.7,
+          "age_days": 346.8,
           "base_points": 40.0,
-          "recency_factor": 0.0049,
+          "recency_factor": 0.0048,
           "points": 0.19,
           "reason": "job-change event about 12 months ago"
         },
@@ -459,7 +576,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-01-02T18:29:00Z",
-          "age_days": 341.1,
+          "age_days": 342.2,
           "base_points": 22.0,
           "recency_factor": 0.0004,
           "points": 0.01,
@@ -470,7 +587,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-01-17T00:06:00Z",
-          "age_days": 326.8,
+          "age_days": 327.9,
           "base_points": 22.0,
           "recency_factor": 0.0005,
           "points": 0.01,
@@ -481,7 +598,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2025-10-17T18:52:00Z",
-          "age_days": 418.1,
+          "age_days": 419.1,
           "base_points": 22.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -490,14 +607,14 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 7,
       "account_id": "acct_0121",
       "name": "Bluestone Robotics",
       "industry": "Media",
       "score": 7,
       "priority": "low",
-      "evidence_points": 7.01,
-      "why": "Bluestone Robotics scored 7/100 on 7 evidence points: internal rep note about 8 months ago, job-change event about 7 months ago, internal rep note about 9 months ago, plus 6 more.",
+      "evidence_points": 6.91,
+      "why": "Bluestone Robotics scored 7/100 on 7 evidence points: internal rep note about 8 months ago, job-change event about 8 months ago, internal rep note about 9 months ago, plus 6 more.",
       "top_kinds": [
         "internal_note",
         "job_change"
@@ -508,10 +625,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-04-28T06:17:00Z",
-          "age_days": 225.6,
+          "age_days": 226.7,
           "base_points": 26.0,
-          "recency_factor": 0.0738,
-          "points": 1.92,
+          "recency_factor": 0.0729,
+          "points": 1.9,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -519,21 +636,21 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-04-29T11:22:00Z",
-          "age_days": 224.4,
+          "age_days": 225.4,
           "base_points": 40.0,
-          "recency_factor": 0.0316,
-          "points": 1.26,
-          "reason": "job-change event about 7 months ago"
+          "recency_factor": 0.031,
+          "points": 1.24,
+          "reason": "job-change event about 8 months ago"
         },
         {
           "signal_id": "sig_00512",
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-03-06T09:42:00Z",
-          "age_days": 278.4,
+          "age_days": 279.5,
           "base_points": 26.0,
-          "recency_factor": 0.0401,
-          "points": 1.04,
+          "recency_factor": 0.0396,
+          "points": 1.03,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -541,10 +658,10 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-05-20T08:26:00Z",
-          "age_days": 203.5,
+          "age_days": 204.6,
           "base_points": 30.0,
-          "recency_factor": 0.0294,
-          "points": 0.88,
+          "recency_factor": 0.0289,
+          "points": 0.87,
           "reason": "infrastructure shift about 7 months ago"
         },
         {
@@ -552,10 +669,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-03-29T06:00:00Z",
-          "age_days": 255.6,
+          "age_days": 256.7,
           "base_points": 44.0,
-          "recency_factor": 0.0195,
-          "points": 0.86,
+          "recency_factor": 0.0192,
+          "points": 0.84,
           "reason": "job-change event at Director about 9 months ago"
         },
         {
@@ -563,10 +680,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-03-12T13:35:00Z",
-          "age_days": 272.3,
+          "age_days": 273.4,
           "base_points": 40.0,
-          "recency_factor": 0.0151,
-          "points": 0.6,
+          "recency_factor": 0.0148,
+          "points": 0.59,
           "reason": "job-change event about 9 months ago"
         },
         {
@@ -574,9 +691,9 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2025-12-14T04:38:00Z",
-          "age_days": 360.6,
+          "age_days": 361.7,
           "base_points": 26.0,
-          "recency_factor": 0.0155,
+          "recency_factor": 0.0153,
           "points": 0.4,
           "reason": "internal rep note about 12 months ago"
         },
@@ -585,10 +702,10 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-03-06T23:32:00Z",
-          "age_days": 277.9,
+          "age_days": 278.9,
           "base_points": 22.0,
           "recency_factor": 0.0016,
-          "points": 0.04,
+          "points": 0.03,
           "reason": "hiring activity about 9 months ago"
         },
         {
@@ -596,7 +713,7 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2025-12-26T03:27:00Z",
-          "age_days": 348.7,
+          "age_days": 349.8,
           "base_points": 22.0,
           "recency_factor": 0.0003,
           "points": 0.01,
@@ -605,13 +722,13 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "account_id": "acct_0189",
       "name": "Deltagrove Dynamics",
       "industry": "SaaS",
       "score": 7,
       "priority": "low",
-      "evidence_points": 6.63,
+      "evidence_points": 6.53,
       "why": "Deltagrove Dynamics scored 7/100 on 7 evidence points: job-change event about 7 months ago, job-change event about 7 months ago, internal rep note about 9 months ago, plus 6 more.",
       "top_kinds": [
         "job_change",
@@ -623,10 +740,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-05-15T20:01:00Z",
-          "age_days": 208.0,
+          "age_days": 209.1,
           "base_points": 40.0,
-          "recency_factor": 0.0406,
-          "points": 1.62,
+          "recency_factor": 0.0399,
+          "points": 1.6,
           "reason": "job-change event about 7 months ago"
         },
         {
@@ -634,10 +751,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-05-04T07:27:00Z",
-          "age_days": 219.5,
+          "age_days": 220.6,
           "base_points": 40.0,
-          "recency_factor": 0.034,
-          "points": 1.36,
+          "recency_factor": 0.0334,
+          "points": 1.34,
           "reason": "job-change event about 7 months ago"
         },
         {
@@ -645,10 +762,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-03-25T22:01:00Z",
-          "age_days": 258.9,
+          "age_days": 260.0,
           "base_points": 26.0,
-          "recency_factor": 0.0502,
-          "points": 1.31,
+          "recency_factor": 0.0496,
+          "points": 1.29,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -656,10 +773,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-04-13T17:40:00Z",
-          "age_days": 240.1,
+          "age_days": 241.2,
           "base_points": 40.0,
-          "recency_factor": 0.0248,
-          "points": 0.99,
+          "recency_factor": 0.0244,
+          "points": 0.97,
           "reason": "job-change event about 8 months ago"
         },
         {
@@ -667,21 +784,21 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-04-30T04:59:00Z",
-          "age_days": 223.6,
+          "age_days": 224.7,
           "base_points": 30.0,
-          "recency_factor": 0.0207,
-          "points": 0.62,
-          "reason": "infrastructure shift about 7 months ago"
+          "recency_factor": 0.0204,
+          "points": 0.61,
+          "reason": "infrastructure shift about 8 months ago"
         },
         {
           "signal_id": "sig_00844",
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-04-27T13:27:00Z",
-          "age_days": 226.3,
+          "age_days": 227.4,
           "base_points": 30.0,
-          "recency_factor": 0.0198,
-          "points": 0.59,
+          "recency_factor": 0.0195,
+          "points": 0.58,
           "reason": "infrastructure shift about 8 months ago"
         },
         {
@@ -689,7 +806,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-03-24T13:04:00Z",
-          "age_days": 260.3,
+          "age_days": 261.4,
           "base_points": 22.0,
           "recency_factor": 0.0024,
           "points": 0.05,
@@ -700,7 +817,7 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2025-09-25T14:08:00Z",
-          "age_days": 440.3,
+          "age_days": 441.3,
           "base_points": 44.0,
           "recency_factor": 0.0011,
           "points": 0.05,
@@ -711,7 +828,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-03-14T16:54:00Z",
-          "age_days": 270.1,
+          "age_days": 271.2,
           "base_points": 22.0,
           "recency_factor": 0.0019,
           "points": 0.04,
@@ -720,14 +837,14 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "account_id": "acct_0192",
       "name": "Falcongate Works",
       "industry": "Logistics",
       "score": 7,
       "priority": "low",
-      "evidence_points": 6.63,
-      "why": "Falcongate Works scored 7/100 on 7 evidence points: job-change event at Director about 7 months ago, internal rep note about 8 months ago, job-change event at VP+ about 8 months ago, plus 6 more.",
+      "evidence_points": 6.52,
+      "why": "Falcongate Works scored 7/100 on 7 evidence points: job-change event at Director about 7 months ago, internal rep note about 8 months ago, job-change event at VP+ about 9 months ago, plus 6 more.",
       "top_kinds": [
         "job_change",
         "internal_note"
@@ -738,10 +855,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-05-22T14:51:00Z",
-          "age_days": 201.2,
+          "age_days": 202.3,
           "base_points": 44.0,
-          "recency_factor": 0.0451,
-          "points": 1.98,
+          "recency_factor": 0.0443,
+          "points": 1.95,
           "reason": "job-change event at Director about 7 months ago"
         },
         {
@@ -749,10 +866,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-04-02T22:16:00Z",
-          "age_days": 250.9,
+          "age_days": 252.0,
           "base_points": 26.0,
-          "recency_factor": 0.0551,
-          "points": 1.43,
+          "recency_factor": 0.0544,
+          "points": 1.41,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -760,21 +877,21 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-03-30T01:48:00Z",
-          "age_days": 254.8,
+          "age_days": 255.8,
           "base_points": 52.0,
-          "recency_factor": 0.0198,
-          "points": 1.03,
-          "reason": "job-change event at VP+ about 8 months ago"
+          "recency_factor": 0.0194,
+          "points": 1.01,
+          "reason": "job-change event at VP+ about 9 months ago"
         },
         {
           "signal_id": "sig_00873",
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-05-08T10:41:00Z",
-          "age_days": 215.4,
+          "age_days": 216.5,
           "base_points": 30.0,
-          "recency_factor": 0.0239,
-          "points": 0.72,
+          "recency_factor": 0.0235,
+          "points": 0.7,
           "reason": "infrastructure shift about 7 months ago"
         },
         {
@@ -782,10 +899,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-01-27T21:54:00Z",
-          "age_days": 315.9,
+          "age_days": 317.0,
           "base_points": 26.0,
-          "recency_factor": 0.026,
-          "points": 0.68,
+          "recency_factor": 0.0257,
+          "points": 0.67,
           "reason": "internal rep note about 11 months ago"
         },
         {
@@ -793,20 +910,20 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-04-30T04:44:00Z",
-          "age_days": 223.6,
+          "age_days": 224.7,
           "base_points": 30.0,
-          "recency_factor": 0.0207,
-          "points": 0.62,
-          "reason": "infrastructure shift about 7 months ago"
+          "recency_factor": 0.0204,
+          "points": 0.61,
+          "reason": "infrastructure shift about 8 months ago"
         },
         {
           "signal_id": "sig_00874",
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2025-11-24T17:47:00Z",
-          "age_days": 380.1,
+          "age_days": 381.2,
           "base_points": 40.0,
-          "recency_factor": 0.0029,
+          "recency_factor": 0.0028,
           "points": 0.11,
           "reason": "job-change event about 1 years ago"
         },
@@ -815,9 +932,9 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-03-30T11:43:00Z",
-          "age_days": 254.4,
+          "age_days": 255.4,
           "base_points": 22.0,
-          "recency_factor": 0.0028,
+          "recency_factor": 0.0027,
           "points": 0.06,
           "reason": "hiring activity about 8 months ago"
         },
@@ -826,7 +943,7 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2025-04-18T09:52:00Z",
-          "age_days": 600.4,
+          "age_days": 601.5,
           "base_points": 30.0,
           "recency_factor": 0.0,
           "points": 0.0,
@@ -835,13 +952,13 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 10,
       "account_id": "acct_0028",
       "name": "Vertexpeak Software",
       "industry": "Real Estate",
       "score": 6,
       "priority": "low",
-      "evidence_points": 6.5,
+      "evidence_points": 6.4,
       "why": "Vertexpeak Software scored 6/100 on 6 evidence points: job-change event about 7 months ago, internal rep note about 8 months ago, internal rep note about 9 months ago, plus 7 more.",
       "top_kinds": [
         "job_change",
@@ -853,10 +970,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-05-22T15:28:00Z",
-          "age_days": 201.2,
+          "age_days": 202.3,
           "base_points": 40.0,
-          "recency_factor": 0.0451,
-          "points": 1.8,
+          "recency_factor": 0.0443,
+          "points": 1.77,
           "reason": "job-change event about 7 months ago"
         },
         {
@@ -864,10 +981,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-04-01T06:46:00Z",
-          "age_days": 252.6,
+          "age_days": 253.6,
           "base_points": 26.0,
-          "recency_factor": 0.0541,
-          "points": 1.41,
+          "recency_factor": 0.0534,
+          "points": 1.39,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -875,10 +992,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-03-02T05:14:00Z",
-          "age_days": 282.6,
+          "age_days": 283.7,
           "base_points": 26.0,
-          "recency_factor": 0.0382,
-          "points": 0.99,
+          "recency_factor": 0.0377,
+          "points": 0.98,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -886,10 +1003,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-02-22T15:18:00Z",
-          "age_days": 290.2,
+          "age_days": 291.3,
           "base_points": 52.0,
-          "recency_factor": 0.0114,
-          "points": 0.6,
+          "recency_factor": 0.0113,
+          "points": 0.59,
           "reason": "job-change event at VP+ about 10 months ago"
         },
         {
@@ -897,10 +1014,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-01-17T21:41:00Z",
-          "age_days": 325.9,
+          "age_days": 327.0,
           "base_points": 26.0,
-          "recency_factor": 0.0232,
-          "points": 0.6,
+          "recency_factor": 0.0229,
+          "points": 0.59,
           "reason": "internal rep note about 11 months ago"
         },
         {
@@ -908,9 +1025,9 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-01-07T07:26:00Z",
-          "age_days": 336.5,
+          "age_days": 337.6,
           "base_points": 26.0,
-          "recency_factor": 0.0205,
+          "recency_factor": 0.0202,
           "points": 0.53,
           "reason": "internal rep note about 11 months ago"
         },
@@ -919,10 +1036,10 @@
           "kind": "infra_shift",
           "source": "wappalyzer",
           "captured_at": "2026-04-01T01:09:00Z",
-          "age_days": 252.8,
+          "age_days": 253.9,
           "base_points": 30.0,
-          "recency_factor": 0.0125,
-          "points": 0.38,
+          "recency_factor": 0.0123,
+          "points": 0.37,
           "reason": "infrastructure shift about 8 months ago"
         },
         {
@@ -930,10 +1047,10 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-05-07T02:18:00Z",
-          "age_days": 216.7,
+          "age_days": 217.8,
           "base_points": 22.0,
-          "recency_factor": 0.0067,
-          "points": 0.15,
+          "recency_factor": 0.0065,
+          "points": 0.14,
           "reason": "hiring activity about 7 months ago"
         },
         {
@@ -941,7 +1058,7 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-03-04T17:04:00Z",
-          "age_days": 280.1,
+          "age_days": 281.2,
           "base_points": 22.0,
           "recency_factor": 0.0015,
           "points": 0.03,
@@ -952,7 +1069,7 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2025-12-18T06:12:00Z",
-          "age_days": 356.6,
+          "age_days": 357.7,
           "base_points": 22.0,
           "recency_factor": 0.0003,
           "points": 0.01,
@@ -961,13 +1078,13 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 11,
       "account_id": "acct_0161",
       "name": "Summitpoint Dynamics",
       "industry": "Energy",
       "score": 6,
       "priority": "low",
-      "evidence_points": 6.39,
+      "evidence_points": 6.32,
       "why": "Summitpoint Dynamics scored 6/100 on 6 evidence points: internal rep note about 7 months ago, internal rep note about 7 months ago, job-change event at VP+ about 9 months ago, plus 5 more.",
       "top_kinds": [
         "internal_note",
@@ -979,10 +1096,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-05-22T20:36:00Z",
-          "age_days": 201.0,
+          "age_days": 202.1,
           "base_points": 26.0,
-          "recency_factor": 0.0981,
-          "points": 2.55,
+          "recency_factor": 0.0969,
+          "points": 2.52,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -990,10 +1107,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-05-12T22:48:00Z",
-          "age_days": 210.9,
+          "age_days": 212.0,
           "base_points": 26.0,
-          "recency_factor": 0.0875,
-          "points": 2.27,
+          "recency_factor": 0.0864,
+          "points": 2.25,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1001,10 +1118,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-03-17T01:10:00Z",
-          "age_days": 267.8,
+          "age_days": 268.9,
           "base_points": 52.0,
-          "recency_factor": 0.0162,
-          "points": 0.84,
+          "recency_factor": 0.0159,
+          "points": 0.83,
           "reason": "job-change event at VP+ about 9 months ago"
         },
         {
@@ -1012,10 +1129,10 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-04-04T06:31:00Z",
-          "age_days": 249.6,
+          "age_days": 250.7,
           "base_points": 30.0,
-          "recency_factor": 0.0132,
-          "points": 0.4,
+          "recency_factor": 0.013,
+          "points": 0.39,
           "reason": "infrastructure shift about 8 months ago"
         },
         {
@@ -1023,9 +1140,9 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-01-14T00:55:00Z",
-          "age_days": 329.8,
+          "age_days": 330.9,
           "base_points": 44.0,
-          "recency_factor": 0.0062,
+          "recency_factor": 0.0061,
           "points": 0.27,
           "reason": "job-change event at Director about 11 months ago"
         },
@@ -1034,7 +1151,7 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2025-09-23T09:39:00Z",
-          "age_days": 442.4,
+          "age_days": 443.5,
           "base_points": 44.0,
           "recency_factor": 0.0011,
           "points": 0.05,
@@ -1045,7 +1162,7 @@
           "kind": "infra_shift",
           "source": "builtwith",
           "captured_at": "2025-08-21T12:20:00Z",
-          "age_days": 475.3,
+          "age_days": 476.4,
           "base_points": 30.0,
           "recency_factor": 0.0003,
           "points": 0.01,
@@ -1056,7 +1173,7 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2025-03-26T03:07:00Z",
-          "age_days": 623.7,
+          "age_days": 624.8,
           "base_points": 22.0,
           "recency_factor": 0.0,
           "points": 0.0,
@@ -1065,13 +1182,13 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 12,
       "account_id": "acct_0169",
       "name": "Novashore Foods",
       "industry": "Retail",
       "score": 6,
       "priority": "low",
-      "evidence_points": 6.2,
+      "evidence_points": 6.12,
       "why": "Novashore Foods scored 6/100 on 6 evidence points: internal rep note about 7 months ago, internal rep note about 7 months ago, internal rep note about 8 months ago, plus 2 more.",
       "top_kinds": [
         "internal_note"
@@ -1082,10 +1199,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-05-01T17:19:00Z",
-          "age_days": 222.1,
+          "age_days": 223.2,
           "base_points": 26.0,
-          "recency_factor": 0.0768,
-          "points": 2.0,
+          "recency_factor": 0.0759,
+          "points": 1.97,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1093,10 +1210,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-04-30T12:12:00Z",
-          "age_days": 223.3,
+          "age_days": 224.4,
           "base_points": 26.0,
-          "recency_factor": 0.0758,
-          "points": 1.97,
+          "recency_factor": 0.0748,
+          "points": 1.95,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1104,10 +1221,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-04-18T09:34:00Z",
-          "age_days": 235.4,
+          "age_days": 236.5,
           "base_points": 26.0,
-          "recency_factor": 0.0659,
-          "points": 1.71,
+          "recency_factor": 0.0651,
+          "points": 1.69,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -1115,10 +1232,10 @@
           "kind": "infra_shift",
           "source": "wappalyzer",
           "captured_at": "2026-04-19T19:44:00Z",
-          "age_days": 234.0,
+          "age_days": 235.1,
           "base_points": 30.0,
-          "recency_factor": 0.0173,
-          "points": 0.52,
+          "recency_factor": 0.017,
+          "points": 0.51,
           "reason": "infrastructure shift about 8 months ago"
         },
         {
@@ -1126,7 +1243,7 @@
           "kind": "infra_shift",
           "source": "wappalyzer",
           "captured_at": "2025-07-12T03:41:00Z",
-          "age_days": 515.7,
+          "age_days": 516.8,
           "base_points": 30.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -1135,13 +1252,13 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 13,
       "account_id": "acct_0125",
       "name": "Novabridge Analytics",
       "industry": "Fintech",
       "score": 6,
       "priority": "low",
-      "evidence_points": 6.17,
+      "evidence_points": 6.08,
       "why": "Novabridge Analytics scored 6/100 on 6 evidence points: internal rep note about 7 months ago, job-change event at VP+ about 8 months ago, job-change event about 8 months ago, plus 3 more.",
       "top_kinds": [
         "internal_note",
@@ -1153,10 +1270,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-05-17T17:52:00Z",
-          "age_days": 206.1,
+          "age_days": 207.2,
           "base_points": 26.0,
-          "recency_factor": 0.0925,
-          "points": 2.4,
+          "recency_factor": 0.0913,
+          "points": 2.37,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1164,10 +1281,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-04-19T12:14:00Z",
-          "age_days": 234.3,
+          "age_days": 235.4,
           "base_points": 52.0,
-          "recency_factor": 0.0271,
-          "points": 1.41,
+          "recency_factor": 0.0266,
+          "points": 1.38,
           "reason": "job-change event at VP+ about 8 months ago"
         },
         {
@@ -1175,10 +1292,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-04-22T16:07:00Z",
-          "age_days": 231.2,
+          "age_days": 232.3,
           "base_points": 40.0,
-          "recency_factor": 0.0284,
-          "points": 1.14,
+          "recency_factor": 0.0279,
+          "points": 1.12,
           "reason": "job-change event about 8 months ago"
         },
         {
@@ -1186,10 +1303,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-04-04T20:24:00Z",
-          "age_days": 249.0,
+          "age_days": 250.1,
           "base_points": 40.0,
-          "recency_factor": 0.0216,
-          "points": 0.86,
+          "recency_factor": 0.0212,
+          "points": 0.85,
           "reason": "job-change event about 8 months ago"
         },
         {
@@ -1197,18 +1314,18 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-03-30T09:29:00Z",
-          "age_days": 254.4,
+          "age_days": 255.5,
           "base_points": 30.0,
-          "recency_factor": 0.0122,
+          "recency_factor": 0.0119,
           "points": 0.36,
-          "reason": "infrastructure shift about 8 months ago"
+          "reason": "infrastructure shift about 9 months ago"
         },
         {
           "signal_id": "sig_00533",
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2025-10-26T10:49:00Z",
-          "age_days": 409.4,
+          "age_days": 410.5,
           "base_points": 22.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -1217,13 +1334,13 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 14,
       "account_id": "acct_0141",
       "name": "Harborriver Logistics",
       "industry": "Healthcare",
       "score": 6,
       "priority": "low",
-      "evidence_points": 6.11,
+      "evidence_points": 6.02,
       "why": "Harborriver Logistics scored 6/100 on 6 evidence points: internal rep note about 7 months ago, internal rep note about 9 months ago, job-change event at VP+ about 9 months ago, plus 6 more.",
       "top_kinds": [
         "internal_note",
@@ -1235,10 +1352,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-04-30T15:24:00Z",
-          "age_days": 223.2,
+          "age_days": 224.3,
           "base_points": 26.0,
-          "recency_factor": 0.0759,
-          "points": 1.97,
+          "recency_factor": 0.0749,
+          "points": 1.95,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1246,10 +1363,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-03-18T23:04:00Z",
-          "age_days": 265.9,
+          "age_days": 267.0,
           "base_points": 26.0,
-          "recency_factor": 0.0463,
-          "points": 1.21,
+          "recency_factor": 0.0458,
+          "points": 1.19,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -1257,10 +1374,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-03-22T20:35:00Z",
-          "age_days": 262.0,
+          "age_days": 263.1,
           "base_points": 52.0,
-          "recency_factor": 0.0177,
-          "points": 0.92,
+          "recency_factor": 0.0174,
+          "points": 0.9,
           "reason": "job-change event at VP+ about 9 months ago"
         },
         {
@@ -1268,10 +1385,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-02-22T23:38:00Z",
-          "age_days": 289.9,
+          "age_days": 290.9,
           "base_points": 26.0,
-          "recency_factor": 0.0351,
-          "points": 0.91,
+          "recency_factor": 0.0347,
+          "points": 0.9,
           "reason": "internal rep note about 10 months ago"
         },
         {
@@ -1279,9 +1396,9 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2025-12-11T11:43:00Z",
-          "age_days": 363.4,
+          "age_days": 364.4,
           "base_points": 26.0,
-          "recency_factor": 0.015,
+          "recency_factor": 0.0148,
           "points": 0.39,
           "reason": "internal rep note about 12 months ago"
         },
@@ -1290,10 +1407,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2025-11-20T22:48:00Z",
-          "age_days": 383.9,
+          "age_days": 385.0,
           "base_points": 26.0,
-          "recency_factor": 0.0119,
-          "points": 0.31,
+          "recency_factor": 0.0117,
+          "points": 0.3,
           "reason": "internal rep note about 1.1 years ago"
         },
         {
@@ -1301,9 +1418,9 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-05-22T15:33:00Z",
-          "age_days": 201.2,
+          "age_days": 202.3,
           "base_points": 22.0,
-          "recency_factor": 0.0096,
+          "recency_factor": 0.0093,
           "points": 0.21,
           "reason": "hiring activity about 7 months ago"
         },
@@ -1312,10 +1429,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2025-12-15T03:10:00Z",
-          "age_days": 359.7,
+          "age_days": 360.8,
           "base_points": 40.0,
           "recency_factor": 0.0039,
-          "points": 0.16,
+          "points": 0.15,
           "reason": "job-change event about 12 months ago"
         },
         {
@@ -1323,7 +1440,7 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2026-02-25T17:18:00Z",
-          "age_days": 287.1,
+          "age_days": 288.2,
           "base_points": 22.0,
           "recency_factor": 0.0013,
           "points": 0.03,
@@ -1332,13 +1449,13 @@
       ]
     },
     {
-      "rank": 14,
+      "rank": 15,
       "account_id": "acct_0030",
       "name": "Atlasloop Group",
       "industry": "Logistics",
       "score": 6,
       "priority": "low",
-      "evidence_points": 6.1,
+      "evidence_points": 6.01,
       "why": "Atlasloop Group scored 6/100 on 6 evidence points: internal rep note about 7 months ago, internal rep note about 8 months ago, job-change event at Director about 7 months ago, plus 5 more.",
       "top_kinds": [
         "internal_note",
@@ -1350,10 +1467,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-05-15T07:50:00Z",
-          "age_days": 208.5,
+          "age_days": 209.6,
           "base_points": 26.0,
-          "recency_factor": 0.0899,
-          "points": 2.34,
+          "recency_factor": 0.0888,
+          "points": 2.31,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1361,10 +1478,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-04-26T11:07:00Z",
-          "age_days": 227.4,
+          "age_days": 228.5,
           "base_points": 26.0,
-          "recency_factor": 0.0723,
-          "points": 1.88,
+          "recency_factor": 0.0714,
+          "points": 1.86,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -1372,10 +1489,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-05-06T06:05:00Z",
-          "age_days": 217.6,
+          "age_days": 218.7,
           "base_points": 44.0,
-          "recency_factor": 0.035,
-          "points": 1.54,
+          "recency_factor": 0.0345,
+          "points": 1.52,
           "reason": "job-change event at Director about 7 months ago"
         },
         {
@@ -1383,10 +1500,10 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-05-06T18:16:00Z",
-          "age_days": 217.1,
+          "age_days": 218.2,
           "base_points": 22.0,
-          "recency_factor": 0.0066,
-          "points": 0.15,
+          "recency_factor": 0.0065,
+          "points": 0.14,
           "reason": "hiring activity about 7 months ago"
         },
         {
@@ -1394,10 +1511,10 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-04-26T13:49:00Z",
-          "age_days": 227.3,
+          "age_days": 228.3,
           "base_points": 22.0,
-          "recency_factor": 0.0052,
-          "points": 0.12,
+          "recency_factor": 0.0051,
+          "points": 0.11,
           "reason": "hiring activity about 8 months ago"
         },
         {
@@ -1405,9 +1522,9 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2026-04-03T03:45:00Z",
-          "age_days": 250.7,
+          "age_days": 251.8,
           "base_points": 22.0,
-          "recency_factor": 0.0031,
+          "recency_factor": 0.003,
           "points": 0.07,
           "reason": "hiring activity about 8 months ago"
         },
@@ -1416,7 +1533,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2025-03-20T06:55:00Z",
-          "age_days": 629.6,
+          "age_days": 630.6,
           "base_points": 22.0,
           "recency_factor": 0.0,
           "points": 0.0,
@@ -1427,7 +1544,7 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2025-08-24T16:44:00Z",
-          "age_days": 472.1,
+          "age_days": 473.2,
           "base_points": 22.0,
           "recency_factor": 0.0,
           "points": 0.0,
@@ -1436,13 +1553,13 @@
       ]
     },
     {
-      "rank": 15,
+      "rank": 16,
       "account_id": "acct_0191",
       "name": "Birchwind Group",
       "industry": "Fintech",
       "score": 6,
       "priority": "low",
-      "evidence_points": 5.82,
+      "evidence_points": 5.74,
       "why": "Birchwind Group scored 6/100 on 6 evidence points: internal rep note about 8 months ago, job-change event about 7 months ago, internal rep note about 9 months ago, plus 5 more.",
       "top_kinds": [
         "internal_note",
@@ -1454,10 +1571,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-04-16T15:35:00Z",
-          "age_days": 237.2,
+          "age_days": 238.3,
           "base_points": 26.0,
-          "recency_factor": 0.0646,
-          "points": 1.68,
+          "recency_factor": 0.0638,
+          "points": 1.66,
           "reason": "internal rep note about 8 months ago"
         },
         {
@@ -1465,10 +1582,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-05-10T17:53:00Z",
-          "age_days": 213.1,
+          "age_days": 214.2,
           "base_points": 40.0,
-          "recency_factor": 0.0375,
-          "points": 1.5,
+          "recency_factor": 0.0369,
+          "points": 1.48,
           "reason": "job-change event about 7 months ago"
         },
         {
@@ -1476,10 +1593,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-03-27T08:05:00Z",
-          "age_days": 257.5,
+          "age_days": 258.6,
           "base_points": 26.0,
-          "recency_factor": 0.0511,
-          "points": 1.33,
+          "recency_factor": 0.0504,
+          "points": 1.31,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -1487,10 +1604,10 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-04-26T23:42:00Z",
-          "age_days": 226.9,
+          "age_days": 227.9,
           "base_points": 30.0,
-          "recency_factor": 0.0196,
-          "points": 0.59,
+          "recency_factor": 0.0193,
+          "points": 0.58,
           "reason": "infrastructure shift about 8 months ago"
         },
         {
@@ -1498,10 +1615,10 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-04-20T09:28:00Z",
-          "age_days": 233.4,
+          "age_days": 234.5,
           "base_points": 30.0,
-          "recency_factor": 0.0175,
-          "points": 0.53,
+          "recency_factor": 0.0172,
+          "points": 0.52,
           "reason": "infrastructure shift about 8 months ago"
         },
         {
@@ -1509,9 +1626,9 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2025-10-12T04:14:00Z",
-          "age_days": 423.7,
+          "age_days": 424.7,
           "base_points": 26.0,
-          "recency_factor": 0.0075,
+          "recency_factor": 0.0074,
           "points": 0.19,
           "reason": "internal rep note about 1.2 years ago"
         },
@@ -1520,7 +1637,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2025-04-20T13:08:00Z",
-          "age_days": 598.3,
+          "age_days": 599.4,
           "base_points": 22.0,
           "recency_factor": 0.0,
           "points": 0.0,
@@ -1531,7 +1648,7 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2025-11-01T04:18:00Z",
-          "age_days": 403.7,
+          "age_days": 404.7,
           "base_points": 22.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -1540,13 +1657,13 @@
       ]
     },
     {
-      "rank": 16,
+      "rank": 17,
       "account_id": "acct_0070",
       "name": "Orbitwind Retail",
       "industry": "Retail",
       "score": 6,
       "priority": "low",
-      "evidence_points": 5.75,
+      "evidence_points": 5.67,
       "why": "Orbitwind Retail scored 6/100 on 6 evidence points: job-change event at VP+ about 7 months ago, job-change event at Director about 8 months ago, internal rep note about 9 months ago, plus 7 more.",
       "top_kinds": [
         "job_change",
@@ -1558,10 +1675,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-05-13T06:11:00Z",
-          "age_days": 210.6,
+          "age_days": 211.7,
           "base_points": 52.0,
-          "recency_factor": 0.039,
-          "points": 2.03,
+          "recency_factor": 0.0384,
+          "points": 2.0,
           "reason": "job-change event at VP+ about 7 months ago"
         },
         {
@@ -1569,10 +1686,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-04-26T14:31:00Z",
-          "age_days": 227.2,
+          "age_days": 228.3,
           "base_points": 44.0,
-          "recency_factor": 0.0302,
-          "points": 1.33,
+          "recency_factor": 0.0297,
+          "points": 1.31,
           "reason": "job-change event at Director about 8 months ago"
         },
         {
@@ -1580,10 +1697,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-03-13T23:22:00Z",
-          "age_days": 270.9,
+          "age_days": 271.9,
           "base_points": 26.0,
-          "recency_factor": 0.0438,
-          "points": 1.14,
+          "recency_factor": 0.0432,
+          "points": 1.12,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -1591,9 +1708,9 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-01-25T02:00:00Z",
-          "age_days": 318.8,
+          "age_days": 319.8,
           "base_points": 26.0,
-          "recency_factor": 0.0252,
+          "recency_factor": 0.0248,
           "points": 0.65,
           "reason": "internal rep note about 11 months ago"
         },
@@ -1602,9 +1719,9 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-01-21T13:21:00Z",
-          "age_days": 322.3,
+          "age_days": 323.4,
           "base_points": 52.0,
-          "recency_factor": 0.007,
+          "recency_factor": 0.0069,
           "points": 0.36,
           "reason": "job-change event at VP+ about 11 months ago"
         },
@@ -1613,10 +1730,10 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-05-17T20:24:00Z",
-          "age_days": 206.0,
+          "age_days": 207.1,
           "base_points": 22.0,
-          "recency_factor": 0.0086,
-          "points": 0.19,
+          "recency_factor": 0.0084,
+          "points": 0.18,
           "reason": "hiring activity about 7 months ago"
         },
         {
@@ -1624,7 +1741,7 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2026-03-22T01:42:00Z",
-          "age_days": 262.8,
+          "age_days": 263.9,
           "base_points": 22.0,
           "recency_factor": 0.0023,
           "points": 0.05,
@@ -1635,7 +1752,7 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2025-11-12T13:21:00Z",
-          "age_days": 392.3,
+          "age_days": 393.4,
           "base_points": 22.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -1646,7 +1763,7 @@
           "kind": "hiring",
           "source": "greenhouse",
           "captured_at": "2025-08-29T01:22:00Z",
-          "age_days": 467.8,
+          "age_days": 468.9,
           "base_points": 22.0,
           "recency_factor": 0.0,
           "points": 0.0,
@@ -1657,7 +1774,7 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2025-04-06T07:43:00Z",
-          "age_days": 612.5,
+          "age_days": 613.6,
           "base_points": 40.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -1666,13 +1783,13 @@
       ]
     },
     {
-      "rank": 17,
+      "rank": 18,
       "account_id": "acct_0181",
       "name": "Vertexloop Dynamics",
       "industry": "Energy",
       "score": 5,
       "priority": "low",
-      "evidence_points": 5.43,
+      "evidence_points": 5.34,
       "why": "Vertexloop Dynamics scored 5/100 on 5 evidence points: internal rep note about 7 months ago, internal rep note about 9 months ago, infrastructure shift about 7 months ago, plus 4 more.",
       "top_kinds": [
         "internal_note",
@@ -1684,10 +1801,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2026-05-04T20:13:00Z",
-          "age_days": 219.0,
+          "age_days": 220.1,
           "base_points": 26.0,
-          "recency_factor": 0.0797,
-          "points": 2.07,
+          "recency_factor": 0.0787,
+          "points": 2.05,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1695,10 +1812,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-03-23T05:26:00Z",
-          "age_days": 261.6,
+          "age_days": 262.7,
           "base_points": 26.0,
-          "recency_factor": 0.0487,
-          "points": 1.27,
+          "recency_factor": 0.0481,
+          "points": 1.25,
           "reason": "internal rep note about 9 months ago"
         },
         {
@@ -1706,10 +1823,10 @@
           "kind": "infra_shift",
           "source": "dns-records",
           "captured_at": "2026-05-21T11:08:00Z",
-          "age_days": 202.4,
+          "age_days": 203.5,
           "base_points": 30.0,
-          "recency_factor": 0.03,
-          "points": 0.9,
+          "recency_factor": 0.0294,
+          "points": 0.88,
           "reason": "infrastructure shift about 7 months ago"
         },
         {
@@ -1717,10 +1834,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2026-03-01T15:14:00Z",
-          "age_days": 283.2,
+          "age_days": 284.3,
           "base_points": 52.0,
-          "recency_factor": 0.0127,
-          "points": 0.66,
+          "recency_factor": 0.0125,
+          "points": 0.65,
           "reason": "job-change event at VP+ about 9 months ago"
         },
         {
@@ -1728,10 +1845,10 @@
           "kind": "infra_shift",
           "source": "builtwith",
           "captured_at": "2026-03-14T18:18:00Z",
-          "age_days": 270.1,
+          "age_days": 271.2,
           "base_points": 30.0,
-          "recency_factor": 0.0093,
-          "points": 0.28,
+          "recency_factor": 0.0091,
+          "points": 0.27,
           "reason": "infrastructure shift about 9 months ago"
         },
         {
@@ -1739,10 +1856,10 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2026-01-08T01:09:00Z",
-          "age_days": 335.8,
+          "age_days": 336.9,
           "base_points": 40.0,
-          "recency_factor": 0.0057,
-          "points": 0.23,
+          "recency_factor": 0.0056,
+          "points": 0.22,
           "reason": "job-change event about 11 months ago"
         },
         {
@@ -1750,7 +1867,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-01-29T22:15:00Z",
-          "age_days": 313.9,
+          "age_days": 315.0,
           "base_points": 22.0,
           "recency_factor": 0.0007,
           "points": 0.02,
@@ -1759,13 +1876,13 @@
       ]
     },
     {
-      "rank": 18,
+      "rank": 19,
       "account_id": "acct_0127",
       "name": "Aspenloop Dynamics",
       "industry": "Logistics",
       "score": 5,
       "priority": "low",
-      "evidence_points": 5.24,
+      "evidence_points": 5.16,
       "why": "Aspenloop Dynamics scored 5/100 on 5 evidence points: internal rep note about 7 months ago, internal rep note about 7 months ago, hiring activity about 7 months ago, plus 2 more.",
       "top_kinds": [
         "internal_note",
@@ -1777,10 +1894,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-05-24T13:43:00Z",
-          "age_days": 199.3,
+          "age_days": 200.4,
           "base_points": 26.0,
-          "recency_factor": 0.1001,
-          "points": 2.6,
+          "recency_factor": 0.0988,
+          "points": 2.57,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1788,10 +1905,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-05-17T04:04:00Z",
-          "age_days": 206.7,
+          "age_days": 207.8,
           "base_points": 26.0,
-          "recency_factor": 0.0919,
-          "points": 2.39,
+          "recency_factor": 0.0907,
+          "points": 2.36,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1799,10 +1916,10 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2026-05-07T12:59:00Z",
-          "age_days": 216.3,
+          "age_days": 217.4,
           "base_points": 22.0,
-          "recency_factor": 0.0068,
-          "points": 0.15,
+          "recency_factor": 0.0066,
+          "points": 0.14,
           "reason": "hiring activity about 7 months ago"
         },
         {
@@ -1810,10 +1927,10 @@
           "kind": "job_change",
           "source": "crunchbase",
           "captured_at": "2025-10-26T19:59:00Z",
-          "age_days": 409.0,
+          "age_days": 410.1,
           "base_points": 52.0,
           "recency_factor": 0.0018,
-          "points": 0.1,
+          "points": 0.09,
           "reason": "job-change event at VP+ about 1.1 years ago"
         },
         {
@@ -1821,7 +1938,7 @@
           "kind": "hiring",
           "source": "lever",
           "captured_at": "2025-11-19T14:25:00Z",
-          "age_days": 385.2,
+          "age_days": 386.3,
           "base_points": 22.0,
           "recency_factor": 0.0001,
           "points": 0.0,
@@ -1830,13 +1947,13 @@
       ]
     },
     {
-      "rank": 19,
+      "rank": 20,
       "account_id": "acct_0142",
       "name": "Bluepeak Networks",
       "industry": "SaaS",
       "score": 5,
       "priority": "low",
-      "evidence_points": 5.2,
+      "evidence_points": 5.11,
       "why": "Bluepeak Networks scored 5/100 on 5 evidence points: internal rep note about 7 months ago, job-change event about 7 months ago, infrastructure shift about 7 months ago, plus 7 more.",
       "top_kinds": [
         "internal_note",
@@ -1849,10 +1966,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2026-05-14T01:32:00Z",
-          "age_days": 209.8,
+          "age_days": 210.9,
           "base_points": 26.0,
-          "recency_factor": 0.0886,
-          "points": 2.3,
+          "recency_factor": 0.0875,
+          "points": 2.28,
           "reason": "internal rep note about 7 months ago"
         },
         {
@@ -1860,10 +1977,10 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2026-05-01T08:00:00Z",
-          "age_days": 222.5,
+          "age_days": 223.6,
           "base_points": 40.0,
-          "recency_factor": 0.0325,
-          "points": 1.3,
+          "recency_factor": 0.0319,
+          "points": 1.28,
           "reason": "job-change event about 7 months ago"
         },
         {
@@ -1871,10 +1988,10 @@
           "kind": "infra_shift",
           "source": "builtwith",
           "captured_at": "2026-05-12T23:21:00Z",
-          "age_days": 210.9,
+          "age_days": 212.0,
           "base_points": 30.0,
-          "recency_factor": 0.0259,
-          "points": 0.78,
+          "recency_factor": 0.0254,
+          "points": 0.76,
           "reason": "infrastructure shift about 7 months ago"
         },
         {
@@ -1882,10 +1999,10 @@
           "kind": "internal_note",
           "source": "call-log",
           "captured_at": "2026-01-09T10:17:00Z",
-          "age_days": 334.4,
+          "age_days": 335.5,
           "base_points": 26.0,
-          "recency_factor": 0.021,
-          "points": 0.55,
+          "recency_factor": 0.0207,
+          "points": 0.54,
           "reason": "internal rep note about 11 months ago"
         },
         {
@@ -1893,10 +2010,10 @@
           "kind": "internal_note",
           "source": "rep-note",
           "captured_at": "2025-10-03T08:11:00Z",
-          "age_days": 432.5,
+          "age_days": 433.6,
           "base_points": 26.0,
-          "recency_factor": 0.0068,
-          "points": 0.18,
+          "recency_factor": 0.0067,
+          "points": 0.17,
           "reason": "internal rep note about 1.2 years ago"
         },
         {
@@ -1904,7 +2021,7 @@
           "kind": "job_change",
           "source": "clearbit",
           "captured_at": "2025-09-23T21:18:00Z",
-          "age_days": 442.0,
+          "age_days": 443.0,
           "base_points": 44.0,
           "recency_factor": 0.0011,
           "points": 0.05,
@@ -1915,10 +2032,10 @@
           "kind": "internal_note",
           "source": "email-thread",
           "captured_at": "2025-04-17T17:18:00Z",
-          "age_days": 601.1,
+          "age_days": 602.2,
           "base_points": 26.0,
           "recency_factor": 0.001,
-          "points": 0.03,
+          "points": 0.02,
           "reason": "internal rep note about 1.6 years ago"
         },
         {
@@ -1926,7 +2043,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2025-12-14T18:03:00Z",
-          "age_days": 360.1,
+          "age_days": 361.2,
           "base_points": 22.0,
           "recency_factor": 0.0002,
           "points": 0.01,
@@ -1937,7 +2054,7 @@
           "kind": "hiring",
           "source": "careers-page",
           "captured_at": "2025-11-25T22:56:00Z",
-          "age_days": 378.9,
+          "age_days": 380.0,
           "base_points": 22.0,
           "recency_factor": 0.0002,
           "points": 0.0,
@@ -1948,82 +2065,11 @@
           "kind": "job_change",
           "source": "linkedin",
           "captured_at": "2025-04-16T17:40:00Z",
-          "age_days": 602.1,
+          "age_days": 603.2,
           "base_points": 52.0,
           "recency_factor": 0.0001,
           "points": 0.0,
-          "reason": "job-change event at VP+ about 1.6 years ago"
-        }
-      ]
-    },
-    {
-      "rank": 20,
-      "account_id": "acct_0147",
-      "name": "Cobaltpeak Media",
-      "industry": "Fintech",
-      "score": 5,
-      "priority": "low",
-      "evidence_points": 5.15,
-      "why": "Cobaltpeak Media scored 5/100 on 5 evidence points: internal rep note about 8 months ago, job-change event about 7 months ago, internal rep note about 8 months ago, plus 2 more.",
-      "top_kinds": [
-        "internal_note",
-        "job_change"
-      ],
-      "trace": [
-        {
-          "signal_id": "sig_00624",
-          "kind": "internal_note",
-          "source": "call-log",
-          "captured_at": "2026-04-23T02:51:00Z",
-          "age_days": 230.7,
-          "base_points": 26.0,
-          "recency_factor": 0.0696,
-          "points": 1.81,
-          "reason": "internal rep note about 8 months ago"
-        },
-        {
-          "signal_id": "sig_00622",
-          "kind": "job_change",
-          "source": "linkedin",
-          "captured_at": "2026-05-16T17:13:00Z",
-          "age_days": 207.1,
-          "base_points": 40.0,
-          "recency_factor": 0.0412,
-          "points": 1.65,
-          "reason": "job-change event about 7 months ago"
-        },
-        {
-          "signal_id": "sig_00621",
-          "kind": "internal_note",
-          "source": "call-log",
-          "captured_at": "2026-04-07T17:32:00Z",
-          "age_days": 246.1,
-          "base_points": 26.0,
-          "recency_factor": 0.0582,
-          "points": 1.51,
-          "reason": "internal rep note about 8 months ago"
-        },
-        {
-          "signal_id": "sig_00620",
-          "kind": "job_change",
-          "source": "linkedin",
-          "captured_at": "2025-12-24T23:07:00Z",
-          "age_days": 349.9,
-          "base_points": 40.0,
-          "recency_factor": 0.0046,
-          "points": 0.18,
-          "reason": "job-change event about 12 months ago"
-        },
-        {
-          "signal_id": "sig_00623",
-          "kind": "hiring",
-          "source": "careers-page",
-          "captured_at": "2025-11-23T16:31:00Z",
-          "age_days": 381.2,
-          "base_points": 22.0,
-          "recency_factor": 0.0001,
-          "points": 0.0,
-          "reason": "hiring activity about 1 years ago"
+          "reason": "job-change event at VP+ about 1.7 years ago"
         }
       ]
     }
@@ -2032,8 +2078,8 @@
     {
       "kind": "hiring",
       "label": "hiring activity",
-      "count": 276,
-      "share": 0.302
+      "count": 275,
+      "share": 0.301
     },
     {
       "kind": "job_change",
@@ -2044,23 +2090,23 @@
     {
       "kind": "infra_shift",
       "label": "infrastructure shift",
-      "count": 215,
-      "share": 0.235
+      "count": 216,
+      "share": 0.236
     },
     {
       "kind": "internal_note",
       "label": "internal rep note",
-      "count": 158,
-      "share": 0.173
+      "count": 159,
+      "share": 0.174
     }
   ],
   "previous_run": {
-    "run_id": "rsc-20261208T175215Z",
-    "generated_at": "2026-12-08T17:52:15Z",
+    "run_id": "rsc-20261209T201346Z",
+    "generated_at": "2026-12-09T20:13:46Z",
     "delta": {
       "high_priority_accounts": 0,
       "top_account_changed": true,
-      "top_account": "Summitline Health"
+      "top_account": "Northfork Group"
     }
   }
 }
