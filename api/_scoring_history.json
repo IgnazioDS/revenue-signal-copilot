@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260902T105424Z",
-      "generated_at": "2026-09-02T10:54:24Z",
-      "as_of": "2026-09-02T10:54:24Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 2,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0191",
-      "top_account_name": "Birchwind Group",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260903T105325Z",
       "generated_at": "2026-09-03T10:53:25Z",
       "as_of": "2026-09-03T10:53:25Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0026",
       "top_account_name": "Cobaltgate Logistics",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261212T214650Z",
+      "generated_at": "2026-12-12T21:46:50Z",
+      "as_of": "2026-12-12T21:46:50Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 2,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0077",
+      "top_account_name": "Northfork Group",
       "calibration_precision": 0.55
     }
   ]
