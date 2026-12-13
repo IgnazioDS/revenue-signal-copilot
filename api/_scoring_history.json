@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260903T105325Z",
-      "generated_at": "2026-09-03T10:53:25Z",
-      "as_of": "2026-09-03T10:53:25Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 2,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0069",
-      "top_account_name": "Ironshore Logistics",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260904T105250Z",
       "generated_at": "2026-09-04T10:52:50Z",
       "as_of": "2026-09-04T10:52:50Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0077",
       "top_account_name": "Northfork Group",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261213T210340Z",
+      "generated_at": "2026-12-13T21:03:40Z",
+      "as_of": "2026-12-13T21:03:40Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 2,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0073",
+      "top_account_name": "Harborshore Robotics",
       "calibration_precision": 0.55
     }
   ]
