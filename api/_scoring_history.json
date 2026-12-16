@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260905T101232Z",
-      "generated_at": "2026-09-05T10:12:32Z",
-      "as_of": "2026-09-05T10:12:32Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 3,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0021",
-      "top_account_name": "Crestloop Media",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260906T103309Z",
       "generated_at": "2026-09-06T10:33:09Z",
       "as_of": "2026-09-06T10:33:09Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0030",
       "top_account_name": "Atlasloop Group",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261216T020138Z",
+      "generated_at": "2026-12-16T02:01:38Z",
+      "as_of": "2026-12-16T02:01:38Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 1,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0112",
+      "top_account_name": "Ridgepoint Software",
       "calibration_precision": 0.55
     }
   ]
