@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260907T115656Z",
-      "generated_at": "2026-09-07T11:56:56Z",
-      "as_of": "2026-09-07T11:56:56Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 1,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0048",
-      "top_account_name": "Bluegate Group",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260908T105245Z",
       "generated_at": "2026-09-08T10:52:45Z",
       "as_of": "2026-09-08T10:52:45Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0112",
       "top_account_name": "Ridgepoint Software",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261217T123739Z",
+      "generated_at": "2026-12-17T12:37:39Z",
+      "as_of": "2026-12-17T12:37:39Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 1,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0144",
+      "top_account_name": "Silverspark Works",
       "calibration_precision": 0.55
     }
   ]
