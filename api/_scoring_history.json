@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260912T101954Z",
-      "generated_at": "2026-09-12T10:19:54Z",
-      "as_of": "2026-09-12T10:19:54Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 1,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0174",
-      "top_account_name": "Quantstone Group",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260913T111959Z",
       "generated_at": "2026-09-13T11:19:59Z",
       "as_of": "2026-09-13T11:19:59Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0173",
       "top_account_name": "Copperspark Retail",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261222T134114Z",
+      "generated_at": "2026-12-22T13:41:14Z",
+      "as_of": "2026-12-22T13:41:14Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 2,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0048",
+      "top_account_name": "Bluegate Group",
       "calibration_precision": 0.55
     }
   ]
