@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260921T122035Z",
-      "generated_at": "2026-09-21T12:20:35Z",
-      "as_of": "2026-09-21T12:20:35Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 1,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0009",
-      "top_account_name": "Falconwind Software",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260922T111144Z",
       "generated_at": "2026-09-22T11:11:44Z",
       "as_of": "2026-09-22T11:11:44Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0049",
       "top_account_name": "Blueline Works",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20261231T140312Z",
+      "generated_at": "2026-12-31T14:03:12Z",
+      "as_of": "2026-12-31T14:03:12Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 2,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0184",
+      "top_account_name": "Summitwind Foods",
       "calibration_precision": 0.55
     }
   ]
