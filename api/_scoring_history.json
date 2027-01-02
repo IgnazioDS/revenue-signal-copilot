@@ -3,20 +3,6 @@
   "schema_version": 1,
   "runs": [
     {
-      "run_id": "rsc-20260923T110320Z",
-      "generated_at": "2026-09-23T11:03:20Z",
-      "as_of": "2026-09-23T11:03:20Z",
-      "metrics": {
-        "accounts_total": 200,
-        "accounts_scored_24h": 200,
-        "signals_detected_24h": 2,
-        "high_priority_accounts": 0
-      },
-      "top_account_id": "acct_0063",
-      "top_account_name": "Northfield Industries",
-      "calibration_precision": 0.5
-    },
-    {
       "run_id": "rsc-20260924T112118Z",
       "generated_at": "2026-09-24T11:21:18Z",
       "as_of": "2026-09-24T11:21:18Z",
@@ -1400,6 +1386,20 @@
       },
       "top_account_id": "acct_0063",
       "top_account_name": "Northfield Industries",
+      "calibration_precision": 0.55
+    },
+    {
+      "run_id": "rsc-20270102T131501Z",
+      "generated_at": "2027-01-02T13:15:01Z",
+      "as_of": "2027-01-02T13:15:01Z",
+      "metrics": {
+        "accounts_total": 200,
+        "accounts_scored_24h": 200,
+        "signals_detected_24h": 1,
+        "high_priority_accounts": 0
+      },
+      "top_account_id": "acct_0013",
+      "top_account_name": "Novaline Media",
       "calibration_precision": 0.55
     }
   ]
